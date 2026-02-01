@@ -1,0 +1,70 @@
+{
+  "tageditor": {
+    "title": "标签编辑器",
+    "section": {
+      "filename": "文件名",
+      "tags": "当前标签",
+      "recommendations": "推荐标签",
+      "input": "添加标签"
+    },
+    "button": {
+      "confirm": "确定",
+      "cancel": "取消",
+      "pin": "固定",
+      "unpin": "取消固定",
+      "refresh": "刷新推荐",
+      "addAll": "全部添加"
+    },
+    "placeholder": {
+      "tagInput": "输入标签，按回车添加",
+      "filename": "输入文件名"
+    },
+    "tooltip": {
+      "deleteTag": "删除标签",
+      "addTag": "添加标签",
+      "pinMode": "固定模式：窗口保持打开，自动保存",
+      "confidence": "置信度",
+      "source": {
+        "filename": "基于文件名",
+        "filetype": "基于文件类型",
+        "similar": "基于相似文件"
+      }
+    },
+    "label": {
+      "commonTags": "共有标签",
+      "partialTags": "部分标签",
+      "fileCount": "{count} 个文件拥有此标签"
+    },
+    "message": {
+      "noTags": "暂无标签",
+      "noRecommendations": "暂无推荐",
+      "loading": "加载中...",
+      "saving": "保存中...",
+      "saved": "已保存",
+      "error": "操作失败"
+    },
+    "confirm": {
+      "deleteTag": "确定要从所有文件中删除此标签吗？",
+      "unsavedChanges": "有未保存的更改，确定要关闭吗？"
+    },
+    "error": {
+      "filenameEmpty": "文件名不能为空",
+      "filenameIllegalChars": "文件名包含非法字符: {chars}",
+      "filenameTooLong": "文件名过长（最大255字符）",
+      "tagEmpty": "标签不能为空",
+      "tagTooLong": "标签过长（最大50字符）",
+      "tagDuplicate": "标签已存在",
+      "loadFailed": "加载标签失败",
+      "saveFailed": "保存失败"
+    },
+    "fileCategory": {
+      "video": "视频",
+      "audio": "音频",
+      "image": "图片",
+      "document": "文档",
+      "card": "卡片",
+      "box": "箱子",
+      "other": "其他"
+    }
+  }
+}

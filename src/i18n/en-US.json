@@ -1,0 +1,70 @@
+{
+  "tageditor": {
+    "title": "Tag Editor",
+    "section": {
+      "filename": "Filename",
+      "tags": "Current Tags",
+      "recommendations": "Recommended Tags",
+      "input": "Add Tag"
+    },
+    "button": {
+      "confirm": "Confirm",
+      "cancel": "Cancel",
+      "pin": "Pin",
+      "unpin": "Unpin",
+      "refresh": "Refresh",
+      "addAll": "Add All"
+    },
+    "placeholder": {
+      "tagInput": "Type tag and press Enter",
+      "filename": "Enter filename"
+    },
+    "tooltip": {
+      "deleteTag": "Delete tag",
+      "addTag": "Add tag",
+      "pinMode": "Pin mode: Window stays open, auto-save",
+      "confidence": "Confidence",
+      "source": {
+        "filename": "Based on filename",
+        "filetype": "Based on file type",
+        "similar": "Based on similar files"
+      }
+    },
+    "label": {
+      "commonTags": "Common Tags",
+      "partialTags": "Partial Tags",
+      "fileCount": "{count} files have this tag"
+    },
+    "message": {
+      "noTags": "No tags",
+      "noRecommendations": "No recommendations",
+      "loading": "Loading...",
+      "saving": "Saving...",
+      "saved": "Saved",
+      "error": "Operation failed"
+    },
+    "confirm": {
+      "deleteTag": "Delete this tag from all files?",
+      "unsavedChanges": "Unsaved changes. Close anyway?"
+    },
+    "error": {
+      "filenameEmpty": "Filename cannot be empty",
+      "filenameIllegalChars": "Filename contains illegal characters: {chars}",
+      "filenameTooLong": "Filename too long (max 255)",
+      "tagEmpty": "Tag cannot be empty",
+      "tagTooLong": "Tag too long (max 50)",
+      "tagDuplicate": "Tag already exists",
+      "loadFailed": "Failed to load tags",
+      "saveFailed": "Failed to save"
+    },
+    "fileCategory": {
+      "video": "Video",
+      "audio": "Audio",
+      "image": "Image",
+      "document": "Document",
+      "card": "Card",
+      "box": "Box",
+      "other": "Other"
+    }
+  }
+}
